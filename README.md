@@ -110,5 +110,3 @@ The core logic for optimization is driven by the following structured prompt, en
 
 This project is for **educational and internship evaluation purposes** under SalesDuo. Feel free to fork and explore further improvements.
 ---
-
-## 🗺️ Project Structure
